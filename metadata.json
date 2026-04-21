@@ -1,5 +1,6 @@
 {
   "name": "AlvvryTech - Komponen PC Performa Tinggi",
   "description": "Platform e-commerce premium untuk perangkat keras komputer kelas atas dan komponen rakit PC, dilengkapi dengan konsultan hardware bertenaga AI.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": []
 }
